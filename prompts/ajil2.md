@@ -111,3 +111,21 @@ def test_password_length_boundary_7_vs_8():
     assert password_strength("abcdef1") == "weak"      # 7
     assert password_strength("abcdefg1") == "strong"   # 8
 ~~~
+]633;E;cat <<'EOF'\x0a\x0a\x0a---\x0a\x0a## Code-only туршилт (docstring-гүй, зөвхөн код)\x0a\x0aОгноо: 2026-12-20\x0aAI: Claude (спецификацийг огт мэдэхгүй тусдаа агент\x3b зөвхөн кодыг нь өгсөн, docstring-гүй)\x0a\x0a### Prompt\x0a\x0aДоорх Python кодод pytest тестүүд бич: параметрчлэл (parametrize), зааг утгууд, сөрөг тохиолдлууд оруул. Тестийг from validators import is_valid_email, password_strength гэж импортлоод ганц файлд өг.\x0a(Prompt-ын дараа validators.py-ийн ЗӨВХӨН кодыг хавсаргасан, спецификацигүй.)\x0a\x0a### AI-ийн хариулт (tests_ai_code_only/test_validators.py)\x0a\x0a~~~python\x0aEOF\x0a;ff040c2c-1792-4878-8dd4-a2c7a77c8006]633;C
+
+---
+
+## Code-only туршилт (docstring-гүй, зөвхөн код)
+
+Огноо: 2026-12-20
+AI: Claude (спецификацийг огт мэдэхгүй тусдаа агент; зөвхөн кодыг нь өгсөн, docstring-гүй)
+
+### Prompt
+
+Доорх Python кодод pytest тестүүд бич: параметрчлэл (parametrize), зааг утгууд, сөрөг тохиолдлууд оруул. Тестийг from validators import is_valid_email, password_strength гэж импортлоод ганц файлд өг.
+(Prompt-ын дараа validators.py-ийн ЗӨВХӨН кодыг хавсаргасан, спецификацигүй.)
+
+### AI-ийн хариулт (tests_ai_code_only/test_validators.py)
+
+~~~python
+~~~
