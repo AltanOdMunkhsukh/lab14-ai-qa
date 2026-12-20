@@ -17,6 +17,7 @@ test(`id локатор — ${DEMO}`, async ({ page }) => {
 
 // Ажил 3: AI-ийн санал болгосон (self-healing) локатор — demo-v2.html-ийн DOM-оос
 test(`self-healing локатор (AI) — ${DEMO}`, async ({ page }) => {
+  test.skip(DEMO !== 'demo-v2.html', 'AI-ийн засвар зөвхөн v2-ын DOM-д зориулагдсан (v1-д auth-form класс байхгүй)');
   await page.goto(pageUrl(DEMO));
   await page.locator('form.auth-form button[type="submit"]').click();
 });
