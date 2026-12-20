@@ -1,0 +1,10 @@
+name,email,age,country,role
+Bold Bat,bold@example.com,25,Mongolia,admin
+Sara Lee,sara@example.com,31,USA,user
+Tom Kim,sara@example.com,29,Korea,user
+Ann Roe,ann.example.com,40,UK,user
+Max Pay,max@example.com,200,Germany,user
+Eve Ray,eve@example.com,0,France,admin
+Zed Poe,,35,Japan,user
+Ivy Lin,ivy@example.com,abc,China,user
+Joe Fox,joe@example.com,27,,user
