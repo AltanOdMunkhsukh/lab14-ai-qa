@@ -1,0 +1,54 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- /home/dell/lab14-ai-qa/venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/dell/lab14-ai-qa
+configfile: pyproject.toml
+testpaths: tests_ai, test_check_staff.py
+collecting ... collected 44 items
+
+tests_ai/test_validators.py::test_email_valid[a@b.co] PASSED             [  2%]
+tests_ai/test_validators.py::test_email_valid[user@example.com] PASSED   [  4%]
+tests_ai/test_validators.py::test_email_valid[first.last@mail.example.org] PASSED [  6%]
+tests_ai/test_validators.py::test_email_valid[a@x.y] PASSED              [  9%]
+tests_ai/test_validators.py::test_email_valid[a@b.test.com] PASSED       [ 11%]
+tests_ai/test_validators.py::test_email_requires_exactly_one_at[ab.co] PASSED [ 13%]
+tests_ai/test_validators.py::test_email_requires_exactly_one_at[a@@b.co] PASSED [ 15%]
+tests_ai/test_validators.py::test_email_requires_exactly_one_at[a@b@c.co] PASSED [ 18%]
+tests_ai/test_validators.py::test_email_requires_dot_after_at[a@b] PASSED [ 20%]
+tests_ai/test_validators.py::test_email_requires_dot_after_at[a@] PASSED [ 22%]
+tests_ai/test_validators.py::test_email_requires_dot_after_at[a.b@c] PASSED [ 25%]
+tests_ai/test_validators.py::test_email_requires_nonempty_local_part[@b.co] PASSED [ 27%]
+tests_ai/test_validators.py::test_email_requires_nonempty_local_part[@example.com] PASSED [ 29%]
+tests_ai/test_validators.py::test_email_test_com_domain_rejected PASSED  [ 31%]
+tests_ai/test_validators.py::test_email_test_com_domain_is_case_insensitive PASSED [ 34%]
+tests_ai/test_validators.py::test_email_dot_right_after_at_counts_as_dot PASSED [ 36%]
+tests_ai/test_validators.py::test_password_weak_when_shorter_than_8[] PASSED [ 38%]
+tests_ai/test_validators.py::test_password_weak_when_shorter_than_8[a1] PASSED [ 40%]
+tests_ai/test_validators.py::test_password_weak_when_shorter_than_8[Abcde1] PASSED [ 43%]
+tests_ai/test_validators.py::test_password_weak_when_shorter_than_8[Abcdef1] PASSED [ 45%]
+tests_ai/test_validators.py::test_password_weak_when_shorter_than_8[1234567] PASSED [ 47%]
+tests_ai/test_validators.py::test_password_medium_when_long_but_missing_digit_or_letter[12345678] PASSED [ 50%]
+tests_ai/test_validators.py::test_password_medium_when_long_but_missing_digit_or_letter[abcdefgh] PASSED [ 52%]
+tests_ai/test_validators.py::test_password_medium_when_long_but_missing_digit_or_letter[ABCDEFGHIJ] PASSED [ 54%]
+tests_ai/test_validators.py::test_password_medium_when_long_but_missing_digit_or_letter[!!!!!!!!] PASSED [ 56%]
+tests_ai/test_validators.py::test_password_strong_with_digit_and_letter[abcdefg1] PASSED [ 59%]
+tests_ai/test_validators.py::test_password_strong_with_digit_and_letter[Passw0rdXYZ] PASSED [ 61%]
+tests_ai/test_validators.py::test_password_strong_with_digit_and_letter[1a2b3c4d5e] PASSED [ 63%]
+tests_ai/test_validators.py::test_password_length_boundary_7_vs_8 PASSED [ 65%]
+test_check_staff.py::test_u1_exact_duplicate_is_found PASSED             [ 68%]
+test_check_staff.py::test_u1_clean_rows_have_no_duplicates PASSED        [ 70%]
+test_check_staff.py::test_u2_same_id_other_person_found PASSED           [ 72%]
+test_check_staff.py::test_u2_exact_duplicate_is_not_u2 PASSED            [ 75%]
+test_check_staff.py::test_c_placeholders_found PASSED                    [ 77%]
+test_check_staff.py::test_c_empty_optional_is_clean PASSED               [ 79%]
+test_check_staff.py::test_v_bad_formats_found PASSED                     [ 81%]
+test_check_staff.py::test_v_clean_and_boundary_values_pass PASSED        [ 84%]
+test_check_staff.py::test_s_latin_space_and_education_found PASSED       [ 86%]
+test_check_staff.py::test_s_hyphen_name_is_clean PASSED                  [ 88%]
+test_check_staff.py::test_a_unknown_unit_and_wrong_name_found PASSED     [ 90%]
+test_check_staff.py::test_a_matching_unit_is_clean PASSED                [ 93%]
+test_check_staff.py::test_t_before_boundary_is_stale PASSED              [ 95%]
+test_check_staff.py::test_t_boundary_day_is_not_stale PASSED             [ 97%]
+test_check_staff.py::test_k1_unique_combo PASSED                         [100%]
+
+============================== 44 passed in 0.09s ==============================
